@@ -1,0 +1,6 @@
+{
+  "name": "ASCII Studio",
+  "description": "Turn Pixels Into Personality. Upload photos and transform them into customizable, animated ASCII artwork with real-time effects and multi-format export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
